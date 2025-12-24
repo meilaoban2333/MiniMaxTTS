@@ -1,0 +1,33 @@
+#######################################
+# Syntax Coloring Map For MiniMaxTTS
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+MiniMaxTTS	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+speak	KEYWORD2
+setApiKey	KEYWORD2
+setGroupId	KEYWORD2
+setVoiceId	KEYWORD2
+setSpeed	KEYWORD2
+setVolume	KEYWORD2
+setPitch	KEYWORD2
+setEmotion	KEYWORD2
+setAudioFormat	KEYWORD2
+setSampleRate	KEYWORD2
+setBitrate	KEYWORD2
+setModel	KEYWORD2
+isPlaying	KEYWORD2
+stop	KEYWORD2
+loop	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
